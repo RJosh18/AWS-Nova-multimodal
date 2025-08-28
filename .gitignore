@@ -1,0 +1,11 @@
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+.env
+_pycache_/
+.pytest_cache/
+.mypy_cache/
+.cache/
+.conda/
+.sagemaker/
+*.log

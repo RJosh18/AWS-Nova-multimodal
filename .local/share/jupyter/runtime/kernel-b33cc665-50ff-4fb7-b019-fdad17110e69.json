@@ -1,0 +1,13 @@
+{
+  "shell_port": 34769,
+  "iopub_port": 49757,
+  "stdin_port": 60319,
+  "control_port": 59807,
+  "hb_port": 50263,
+  "ip": "127.0.0.1",
+  "key": "31732da6-e35379156af9b9fca92e718b",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/home/sagemaker-user/amazon-nova-samples/multimodal-generation/image-generation/notebook/08_object_removal_using_mask_prompt.ipynb"
+}

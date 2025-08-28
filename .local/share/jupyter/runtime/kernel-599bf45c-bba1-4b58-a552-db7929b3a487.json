@@ -1,0 +1,13 @@
+{
+  "shell_port": 37163,
+  "iopub_port": 36711,
+  "stdin_port": 50243,
+  "control_port": 59379,
+  "hb_port": 60357,
+  "ip": "127.0.0.1",
+  "key": "92d23487-bcbc3db5e6ef4f432c44ca87",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/home/sagemaker-user/amazon-nova-samples/multimodal-generation/image-generation/notebook/11_virtual_try_on_basic_use_garment_mask.ipynb"
+}
